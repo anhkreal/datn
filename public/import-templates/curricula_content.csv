@@ -1,0 +1,9 @@
+tt,hoc_ky,ten_hoc_phan,ky_hieu,subject_id,so_tin_chi,prior_study_ids,corequisite_ids,strict_prerequisite_ids
+1,1,Giải tích 1,,3190111,4.0,,,
+2,1,Anh văn A2.1,,4130501,3.0,,,
+3,1,Triết học Mác - Lênin,,2090150,3.0,,,
+4,1,Đồ họa kỹ thuật,,1032750,3.0,,,
+5,1,Nhập môn ngành (CKHK),,1012140,2.0,,,
+9,2,Giải tích 2,,3190121,4.0,3190111,,
+16,2,Vẽ kỹ thuật cơ khí,,1080613,1.0,,,1032750
+31,4,Sức bền vật liệu,,1033070,3.5,1012480,,1012240

@@ -1,0 +1,4 @@
+section_code,class_name,subject_id,lecturer_code,semester_code,capacity,status,prior_study_ids,strict_prerequisite_ids,corequisite_ids
+HP_HDH_22TDT3,22T_DT3,IT4082,GV.00892,2025.2,50,in_progress,,IT3011,
+DUT101.2025.1,Lớp 01,IT3011,GV.00893,2025.2,60,not_started,3190111,3190121,
+HP_CK_2025.1,Lớp CK01,3190121,GV.00892,2025.2,45,in_progress,3190111,,4130501

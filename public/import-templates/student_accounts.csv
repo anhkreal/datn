@@ -1,0 +1,4 @@
+username,password,email,full_name,status,avatar_url,user_code,faculty_code,major_code,cohort_year,phone,date_of_birth,class_name,career_goal,framework_code
+SV2026001,,sv2026001@sv.dut.edu.vn,Nguyễn Văn A,active,,SV2026001,K.CNTT,7480201,2023,0903000001,2005-03-15,22T_DT3,Embedded Software Developer,1017001
+102210001,,annv.102210001@sv.dut.edu.vn,Nguyễn Văn An,active,,102210001,K.CNTT,7480201,2022,0903000002,2004-08-20,22T_DT1,,1017001
+102210045,,anhlt.102210045@sv.dut.edu.vn,Lê Hoàng Anh,active,,102210045,K.CNTT,7480201,2022,0903000003,2004-11-02,22T_DT3,,
